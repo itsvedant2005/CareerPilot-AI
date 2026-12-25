@@ -43,8 +43,14 @@ React Frontend → FastAPI Backend → MongoDB Atlas / Groq API
 ### Resume Analyzer
 ![Resume Analyzer](screenshots/resume-analyzer.png)
 
+### Job Matching
+![Job Matching](screenshots/job-matcher.png)
+
 ### Skill Gap Analysis
-![Skill Gap Analysis](screenshots/skill-gap.png)
+![Skill Gap](screenshots/skill-gap.png)
+
+### Mock Interview
+![Mock Interview](screenshots/mock-interview.png)
 
 ## 🤖 AI Development Experience – Code0
 
