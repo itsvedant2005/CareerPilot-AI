@@ -35,13 +35,6 @@ React Frontend → FastAPI Backend → MongoDB Atlas / Groq API
 ## 🌐 Live Demo
 [CareerPilot-AI](https://vedant-careerpilot-ai.onrender.com/)
 
-## 💻 GitHub Repository
-[CareerPilot-AI](https://github.com/itsvedant2005/CareerPilot-AI)
-
-## 📥 Clone Repository
-[Clone CareerPilot-AI](https://github.com/itsvedant2005/CareerPilot-AI.git)
-
-
 ## 🤖 AI Development Experience – Code0
 
 Used Code0 as an AI-assisted development tool to improve productivity, understand implementation approaches, and debug issues.
