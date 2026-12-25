@@ -35,22 +35,12 @@ React Frontend → FastAPI Backend → MongoDB Atlas / Groq API
 ## 🌐 Live Demo
 [CareerPilot-AI](https://vedant-careerpilot-ai.onrender.com/)
 
-## 📸 Screenshots
+## 💻 GitHub Repository
+[CareerPilot-AI](https://github.com/itsvedant2005/CareerPilot-AI)
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+## 📥 Clone Repository
+[Clone CareerPilot-AI](https://github.com/itsvedant2005/CareerPilot-AI.git)
 
-### Resume Analyzer
-![Resume Analyzer](screenshots/resume-analyzer.png)
-
-### Job Matching
-![Job Matching](screenshots/job-matcher.png)
-
-### Skill Gap Analysis
-![Skill Gap Analysis](screenshots/skill-gap.png)
-
-### Mock Interview
-![Mock Interview](screenshots/mock-interview.png)
 
 ## 🤖 AI Development Experience – Code0
 
